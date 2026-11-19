@@ -1,4 +1,4 @@
-# SENAI Lanches
+# SENAI Lanches Caio Campos
 
 Sistema acadêmico de pedidos para retirada no balcão. O cliente consulta produtos reais, envia o pedido e acompanha o preparo; a equipe autenticada recebe atualizações em tempo real no painel.
 
