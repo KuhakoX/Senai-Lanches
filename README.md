@@ -62,6 +62,18 @@ npx expo start
 
 Leia o QR code com o Expo Go. O `expo-crypto` fornece o token aleatório usado para proteger o acompanhamento. Após alterar variáveis `.env`, reinicie o Expo.
 
+### Gerar e compartilhar um APK Android
+
+O perfil `preview` em `mobile/eas.json` gera um APK de distribuição interna, hospedado pelo EAS. As variáveis locais de `mobile/.env` não são enviadas ao build; configure `EXPO_PUBLIC_SUPABASE_URL` e `EXPO_PUBLIC_SUPABASE_ANON_KEY` no projeto Expo, em **Project settings → Environment variables**, para o ambiente `preview`.
+
+```powershell
+cd mobile
+npx eas-cli@latest login
+npx eas-cli@latest build --platform android --profile preview
+```
+
+Ao terminar, compartilhe o link do build/APK fornecido pelo EAS. A instalação direta não exige publicação na Play Store.
+
 ### Testar a integração completa
 
 1. Com o banco configurado, inicie o painel e entre com a conta vinculada a `staff_profiles`.
